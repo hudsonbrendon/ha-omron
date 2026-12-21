@@ -91,6 +91,8 @@ class OmronCoordinator(DataUpdateCoordinator[dict[str, Any]]):
 
     async def async_start(self) -> None:
         self.data = await self._store.async_load() or {"records": []}
+        if self.records:  # idempotent; keeps statistics complete if they were cleared or renamed
+            self._import_statistics()
         self.config_entry.async_on_unload(
             bluetooth.async_register_callback(
                 self.hass,
