@@ -1,0 +1,17 @@
+{
+  "domain": "omron",
+  "name": "OMRON",
+  "bluetooth": [
+    { "manufacturer_id": 526, "connectable": true },
+    { "local_name": "BLEsmart_*", "connectable": true }
+  ],
+  "codeowners": ["@hudsonbrendon"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters", "recorder"],
+  "documentation": "https://github.com/hudsonbrendon/ha-omron",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/hudsonbrendon/ha-omron/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

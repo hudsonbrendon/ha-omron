@@ -1,0 +1,87 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Choose the monitor",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "pair": {
+        "title": "Pair the monitor",
+        "description": "With the monitor off, hold its Bluetooth button until a blinking \"P\" appears, keep it close to Home Assistant and press Submit. Home Assistant stores its own key in the monitor (the OMRON app will need to pair again)."
+      }
+    },
+    "error": {
+      "pair_failed": "Pairing failed. Make sure \"P\" is blinking and try again."
+    },
+    "abort": {
+      "no_devices_found": "No OMRON monitor seen. Hold the Bluetooth button until \"P\" blinks.",
+      "not_supported": "Not an OMRON monitor.",
+      "already_configured": "Already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "set_clock": "Set the monitor clock on every sync"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "systolic": {
+        "name": "Systolic pressure"
+      },
+      "diastolic": {
+        "name": "Diastolic pressure"
+      },
+      "pulse": {
+        "name": "Pulse"
+      },
+      "mean_arterial_pressure": {
+        "name": "Mean arterial pressure"
+      },
+      "category": {
+        "name": "Classification",
+        "state": {
+          "normal": "Normal",
+          "elevated": "Elevated",
+          "stage_1": "Hypertension stage 1",
+          "stage_2": "Hypertension stage 2",
+          "crisis": "Hypertensive crisis"
+        }
+      },
+      "measured_at": {
+        "name": "Last measurement"
+      },
+      "records": {
+        "name": "Stored readings"
+      },
+      "on_device": {
+        "name": "Readings on the monitor"
+      },
+      "last_sync": {
+        "name": "Last sync"
+      },
+      "device_time": {
+        "name": "Monitor clock"
+      },
+      "rssi": {
+        "name": "Signal"
+      }
+    },
+    "binary_sensor": {
+      "irregular_heartbeat": {
+        "name": "Irregular heartbeat"
+      },
+      "body_movement": {
+        "name": "Body movement"
+      }
+    }
+  }
+}

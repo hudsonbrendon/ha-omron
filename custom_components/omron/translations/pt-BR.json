@@ -1,0 +1,87 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Escolha o medidor",
+        "data": {
+          "address": "Aparelho"
+        }
+      },
+      "pair": {
+        "title": "Parear o medidor",
+        "description": "Com o medidor desligado, segure o botão Bluetooth até aparecer um \"P\" piscando, deixe-o perto do Home Assistant e clique em Enviar. O Home Assistant grava uma chave própria no medidor (o app OMRON vai precisar parear de novo)."
+      }
+    },
+    "error": {
+      "pair_failed": "Não foi possível parear. Confira se o \"P\" está piscando e tente de novo."
+    },
+    "abort": {
+      "no_devices_found": "Nenhum medidor OMRON visto. Segure o botão Bluetooth até o \"P\" piscar.",
+      "not_supported": "Não é um medidor OMRON.",
+      "already_configured": "Já configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções",
+        "data": {
+          "set_clock": "Acertar o relógio do medidor a cada sincronização"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "systolic": {
+        "name": "Pressão sistólica"
+      },
+      "diastolic": {
+        "name": "Pressão diastólica"
+      },
+      "pulse": {
+        "name": "Pulso"
+      },
+      "mean_arterial_pressure": {
+        "name": "Pressão arterial média"
+      },
+      "category": {
+        "name": "Classificação",
+        "state": {
+          "normal": "Normal",
+          "elevated": "Elevada",
+          "stage_1": "Hipertensão estágio 1",
+          "stage_2": "Hipertensão estágio 2",
+          "crisis": "Crise hipertensiva"
+        }
+      },
+      "measured_at": {
+        "name": "Última medição"
+      },
+      "records": {
+        "name": "Medições guardadas"
+      },
+      "on_device": {
+        "name": "Medições no aparelho"
+      },
+      "last_sync": {
+        "name": "Última sincronização"
+      },
+      "device_time": {
+        "name": "Relógio do aparelho"
+      },
+      "rssi": {
+        "name": "Sinal"
+      }
+    },
+    "binary_sensor": {
+      "irregular_heartbeat": {
+        "name": "Batimento irregular"
+      },
+      "body_movement": {
+        "name": "Movimento do corpo"
+      }
+    }
+  }
+}
