@@ -1,0 +1,17 @@
+pytest-homeassistant-custom-component==0.13.375
+ruff
+bleak-retry-connector
+
+# Runtime deps of the HA bluetooth/usb components (installed by HA at runtime,
+# needed explicitly for the test harness on macOS).
+aiousbwatcher
+habluetooth
+bluetooth-adapters
+bluetooth-data-tools
+bleak
+dbus-fast
+pyserial
+serialx
+# Linux-only: HA's `usb` component (pulled in by the bluetooth stack) imports
+# pyudev on Linux. Needed so the CI test harness can set up bluetooth_adapters.
+pyudev; sys_platform == "linux"
